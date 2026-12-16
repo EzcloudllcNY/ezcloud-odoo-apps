@@ -21,6 +21,6 @@ A scheduled action runs every 15 minutes to apply and revert due changes.
 Credits
 =======
 
-Author: EzCloud LLC (https://www.ezcloudllc.com)
+Author: EZ Cloud Labs (https://ezcloudlabs.com)
 
 License: LGPL-3

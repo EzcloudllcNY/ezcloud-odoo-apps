@@ -1,6 +1,6 @@
 # EzCloud Odoo Apps
 
-Free Odoo modules by [EzCloud LLC](https://www.ezcloudllc.com), published on the [Odoo Apps Store](https://apps.odoo.com).
+Free Odoo modules by [EZ Cloud Labs](https://ezcloudlabs.com), published on the [Odoo Apps Store](https://apps.odoo.com).
 
 Each branch matches an Odoo version (`19.0`, `18.0`, ...). Every folder with a `__manifest__.py` is one module.
 

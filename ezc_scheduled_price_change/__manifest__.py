@@ -10,9 +10,10 @@ charm prices (.99 / .95 / .90), preview every new price and margin before
 confirming, and automatically restore the old prices when a promotion ends.
 """,
     "category": "Sales/Sales",
-    "author": "EzCloud LLC",
-    "website": "https://www.ezcloudllc.com",
-    "maintainer": "EzCloud LLC",
+    "author": "EZ Cloud Labs",
+    "website": "https://ezcloudlabs.com",
+    "maintainer": "EZ Cloud Labs",
+    "support": "support@ezcloudlabs.com",
     "license": "LGPL-3",
     "depends": ["sale"],
     "data": [
