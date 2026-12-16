@@ -29,17 +29,17 @@
         <field name="arch" type="xml">
             <form string="Scheduled Price Change">
                 <header>
-                    <button name="action_schedule" type="object" string="Schedule"
+                    <button name="action_schedule" type="object" groups="product.group_product_manager" string="Schedule"
                             class="btn-primary" invisible="state != 'draft'" data-hotkey="v"/>
-                    <button name="action_apply_now" type="object" string="Apply Now"
+                    <button name="action_apply_now" type="object" groups="product.group_product_manager" string="Apply Now"
                             invisible="state not in ('draft', 'scheduled')"
                             confirm="Apply the new prices immediately?"/>
-                    <button name="action_revert_now" type="object" string="Revert Now"
+                    <button name="action_revert_now" type="object" groups="product.group_product_manager" string="Revert Now"
                             invisible="state != 'active'"
                             confirm="Restore the previous prices now?"/>
-                    <button name="action_draft" type="object" string="Back to Draft"
+                    <button name="action_draft" type="object" groups="product.group_product_manager" string="Back to Draft"
                             invisible="state not in ('scheduled', 'cancel')"/>
-                    <button name="action_cancel" type="object" string="Cancel"
+                    <button name="action_cancel" type="object" groups="product.group_product_manager" string="Cancel"
                             invisible="state not in ('draft', 'scheduled')"/>
                     <field name="state" widget="statusbar" statusbar_visible="draft,scheduled,active,done"/>
                 </header>

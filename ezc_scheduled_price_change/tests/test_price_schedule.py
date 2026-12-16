@@ -1,7 +1,7 @@
 from datetime import timedelta
 
 from odoo import fields
-from odoo.exceptions import UserError, ValidationError
+from odoo.exceptions import AccessError, UserError, ValidationError
 from odoo.tests import TransactionCase, tagged
 
 
@@ -199,6 +199,25 @@ class TestPriceSchedule(TransactionCase):
         line = schedule.line_ids
         self.assertAlmostEqual(line.cost, 50.0)
         self.assertAlmostEqual(line.new_margin_percent, 37.5)
+
+    def test_salesman_can_read_but_not_change(self):
+        salesman = self.env["res.users"].create({
+            "name": "Salesman",
+            "login": "ezc_salesman",
+            "group_ids": [(6, 0, [self.env.ref("sales_team.group_sale_salesman").id])],
+        })
+        schedule = self._schedule_from_wizard(value=10)
+        as_salesman = schedule.with_user(salesman)
+        self.assertEqual(as_salesman.line_count, 2)
+        with self.assertRaises(AccessError):
+            self.Schedule.with_user(salesman).create({"date_start": self.now})
+        with self.assertRaises(AccessError):
+            as_salesman.write({"description": "x"})
+        with self.assertRaises(AccessError):
+            self.Wizard.with_user(salesman).create({"value": 5})
+        with self.assertRaises(AccessError):
+            as_salesman.action_apply_now()
+        self.assertEqual(self.product_a.list_price, 100.0)
 
     def test_product_smart_button_count(self):
         self._schedule_from_wizard(value=10)
