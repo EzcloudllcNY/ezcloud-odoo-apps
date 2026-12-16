@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="ezc_recent_tabs.RecentTabsBar">
+        <div t-if="visible" class="o_ezc_recent_tabs d-flex align-items-center border-bottom px-2">
+            <div class="o_ezc_recent_tabs_list d-flex align-items-center gap-1 flex-grow-1" t-ref="list" role="tablist">
+                <t t-foreach="state.tabs" t-as="tab" t-key="tab.id">
+                    <div class="o_ezc_recent_tab d-flex align-items-center"
+                         role="tab"
+                         t-att-aria-selected="recentTabs.isCurrent(tab) ? 'true' : 'false'"
+                         t-att-class="{ 'active': recentTabs.isCurrent(tab), 'o_ezc_pinned': tab.pinned }">
+                        <button t-if="!tab.pinned"
+                                type="button"
+                                class="o_ezc_recent_tab_action o_ezc_recent_tab_close btn btn-link"
+                                title="Close"
+                                aria-label="Close"
+                                t-on-click.stop="() => this.recentTabs.closeTab(tab)">
+                            <i class="fa fa-times" aria-hidden="true"/>
+                        </button>
+                        <a class="o_ezc_recent_tab_link d-flex align-items-center text-reset"
+                           t-att-href="url(tab)"
+                           t-att-title="tab.model_name + ': ' + tab.name"
+                           t-on-click="(ev) => this.onTabClick(ev, tab)"
+                           t-on-mousedown="onTabMouseDown"
+                           t-on-auxclick="(ev) => this.onTabAuxClick(ev, tab)">
+                            <img t-if="recentTabs.appIcon(tab)" class="o_ezc_recent_tab_icon" t-att-src="recentTabs.appIcon(tab)" alt=""/>
+                            <i t-else="" class="fa fa-file-text-o o_ezc_recent_tab_icon_fallback" aria-hidden="true"/>
+                            <span class="o_ezc_recent_tab_name text-truncate" t-esc="tab.name"/>
+                        </a>
+                        <button type="button"
+                                class="o_ezc_recent_tab_action o_ezc_recent_tab_pin btn btn-link"
+                                t-att-title="pinLabel(tab)"
+                                t-att-aria-label="pinLabel(tab)"
+                                t-on-click.stop="() => this.recentTabs.togglePin(tab)">
+                            <i class="fa fa-thumb-tack" aria-hidden="true"/>
+                        </button>
+                    </div>
+                </t>
+            </div>
+            <button t-if="hasUnpinned"
+                    type="button"
+                    class="o_ezc_recent_tabs_clear btn btn-link text-muted ms-1"
+                    title="Close all unpinned tabs"
+                    aria-label="Close all unpinned tabs"
+                    t-on-click="() => this.recentTabs.closeUnpinned()">
+                <i class="fa fa-times-circle" aria-hidden="true"/>
+            </button>
+        </div>
+    </t>
+
+    <t t-inherit="web.WebClient" t-inherit-mode="extension">
+        <xpath expr="//ActionContainer" position="before">
+            <RecentTabsBar t-if="!state.fullscreen"/>
+        </xpath>
+    </t>
+
+</templates>

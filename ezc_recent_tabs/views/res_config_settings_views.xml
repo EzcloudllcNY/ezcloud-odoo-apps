@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_inherit_recent_tabs" model="ir.ui.view">
+        <field name="name">res.config.settings.form.inherit.ezc.recent.tabs</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <div id="languages" position="after">
+                <div id="ezc_recent_tabs">
+                    <block title="Recent Records Tabs" name="ezc_recent_tabs_setting_container">
+                        <setting id="ezc_recent_tabs_max_setting"
+                                 string="Maximum tabs per user"
+                                 help="Unpinned tabs above this number close automatically, least recently used first.">
+                            <field name="ezc_recent_tabs_max" class="o_light_label" style="width: 5rem;"/>
+                        </setting>
+                    </block>
+                </div>
+            </div>
+        </field>
+    </record>
+</odoo>

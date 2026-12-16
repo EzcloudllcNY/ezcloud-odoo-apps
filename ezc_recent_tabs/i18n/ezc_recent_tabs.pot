@@ -1,0 +1,173 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ezc_recent_tabs
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 12:52+0000\n"
+"PO-Revision-Date: 2026-12-16 12:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ezc_recent_tabs
+#: model:ir.model.constraint,message:ezc_recent_tabs.constraint_ezc_recent_tab_record_uniq
+msgid "A record can only have one tab per user."
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__menu_id
+msgid "App"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#. odoo-javascript
+#: code:addons/ezc_recent_tabs/static/src/recent_tabs_bar.xml:0
+msgid "Close"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#. odoo-javascript
+#: code:addons/ezc_recent_tabs/static/src/recent_tabs_bar.xml:0
+msgid "Close all unpinned tabs"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model,name:ezc_recent_tabs.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__display_name
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,help:ezc_recent_tabs.field_res_config_settings__ezc_recent_tabs_max
+msgid ""
+"How many unpinned tabs each user keeps. Older ones close automatically. "
+"Pinned tabs are not counted."
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__id
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,help:ezc_recent_tabs.field_ezc_recent_tab__visit_seq
+msgid ""
+"Increases on every visit; used to close the least recently used tabs first."
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_res_config_settings__ezc_recent_tabs_max
+msgid "Maximum Recent Tabs"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model_terms:ir.ui.view,arch_db:ezc_recent_tabs.res_config_settings_view_form_inherit_recent_tabs
+msgid "Maximum tabs per user"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__res_model
+msgid "Model"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__model_name
+msgid "Model Name"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#. odoo-javascript
+#: code:addons/ezc_recent_tabs/static/src/recent_tabs_bar.js:0
+msgid "Pin"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__pin_date
+msgid "Pin Date"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__pinned
+msgid "Pinned"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model,name:ezc_recent_tabs.model_ezc_recent_tab
+msgid "Recent Record Tab"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model_terms:ir.ui.view,arch_db:ezc_recent_tabs.res_config_settings_view_form_inherit_recent_tabs
+msgid "Recent Records Tabs"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__res_id
+msgid "Record ID"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#. odoo-javascript
+#: code:addons/ezc_recent_tabs/static/src/recent_tabs_service.js:0
+msgid "This record no longer exists or you can no longer access it."
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__name
+msgid "Title"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#. odoo-javascript
+#: code:addons/ezc_recent_tabs/static/src/recent_tabs_bar.js:0
+msgid "Unpin"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model_terms:ir.ui.view,arch_db:ezc_recent_tabs.res_config_settings_view_form_inherit_recent_tabs
+msgid ""
+"Unpinned tabs above this number close automatically, least recently used "
+"first."
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__user_id
+msgid "User"
+msgstr ""
+
+#. module: ezc_recent_tabs
+#: model:ir.model.fields,field_description:ezc_recent_tabs.field_ezc_recent_tab__visit_seq
+msgid "Visit Order"
+msgstr ""

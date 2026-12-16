@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="recent_tab_rule_own" model="ir.rule">
+        <field name="name">Recent tabs: own tabs only</field>
+        <field name="model_id" ref="model_ezc_recent_tab"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+        <field name="groups" eval="[Command.link(ref('base.group_user'))]"/>
+    </record>
+</odoo>

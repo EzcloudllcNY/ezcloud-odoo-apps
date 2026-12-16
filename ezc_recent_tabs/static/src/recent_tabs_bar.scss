@@ -1,0 +1,102 @@
+.o_ezc_recent_tabs {
+    flex: 0 0 auto;
+    min-height: 34px;
+    background-color: $o-view-background-color;
+
+    .o_ezc_recent_tabs_list {
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: thin;
+        padding: 3px 0;
+    }
+
+    .o_ezc_recent_tab {
+        flex: 0 0 auto;
+        max-width: 240px;
+        height: 26px;
+        padding: 0 2px;
+        border: 1px solid $border-color;
+        border-radius: $border-radius;
+        background-color: $o-view-background-color;
+        white-space: nowrap;
+        transition: background-color 0.15s, border-color 0.15s;
+
+        &:hover {
+            background-color: $o-gray-100;
+            border-color: $o-gray-400;
+
+            .o_ezc_recent_tab_action {
+                opacity: 1;
+            }
+        }
+
+        &.active {
+            border-color: $o-action;
+            background-color: rgba($o-action, 0.08);
+            box-shadow: 0 0 0 1px rgba($o-action, 0.15);
+
+            .o_ezc_recent_tab_name {
+                color: $o-action;
+                font-weight: 500;
+            }
+        }
+
+        &.o_ezc_pinned {
+            padding-left: 8px;
+
+            .o_ezc_recent_tab_pin {
+                opacity: 1;
+                color: $o-action;
+            }
+        }
+    }
+
+    .o_ezc_recent_tab_link {
+        gap: 6px;
+        min-width: 0;
+        height: 100%;
+        text-decoration: none;
+    }
+
+    .o_ezc_recent_tab_icon {
+        width: 16px;
+        height: 16px;
+        border-radius: 3px;
+        flex: 0 0 auto;
+    }
+
+    .o_ezc_recent_tab_icon_fallback {
+        width: 16px;
+        text-align: center;
+        color: $o-gray-500;
+    }
+
+    .o_ezc_recent_tab_name {
+        font-size: 0.85rem;
+    }
+
+    .o_ezc_recent_tab_action {
+        padding: 0 4px;
+        font-size: 0.75rem;
+        line-height: 1;
+        color: $o-gray-500;
+        opacity: 0;
+        transition: opacity 0.15s;
+
+        &:hover,
+        &:focus-visible {
+            opacity: 1;
+            color: $o-gray-900;
+        }
+    }
+
+    // Close button sits first and is always visible, so it is always in the same place.
+    .o_ezc_recent_tab_close {
+        opacity: 0.6;
+        margin-right: 2px;
+    }
+
+    .o_ezc_recent_tabs_clear {
+        padding: 0 4px;
+    }
+}
