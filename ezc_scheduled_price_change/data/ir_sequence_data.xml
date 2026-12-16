@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_price_schedule" model="ir.sequence">
+        <field name="name">Scheduled Price Change</field>
+        <field name="code">ezc.price.schedule</field>
+        <field name="prefix">PC/</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+</odoo>

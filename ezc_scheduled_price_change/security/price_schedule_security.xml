@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="price_schedule_comp_rule" model="ir.rule">
+        <field name="name">Scheduled Price Change: multi-company</field>
+        <field name="model_id" ref="model_ezc_price_schedule"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="price_schedule_line_comp_rule" model="ir.rule">
+        <field name="name">Scheduled Price Change Line: multi-company</field>
+        <field name="model_id" ref="model_ezc_price_schedule_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>

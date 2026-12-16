@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ezc_price_schedule_user,ezc.price.schedule.user,model_ezc_price_schedule,base.group_user,1,0,0,0
+access_ezc_price_schedule_manager,ezc.price.schedule.manager,model_ezc_price_schedule,product.group_product_manager,1,1,1,1
+access_ezc_price_schedule_line_user,ezc.price.schedule.line.user,model_ezc_price_schedule_line,base.group_user,1,0,0,0
+access_ezc_price_schedule_line_manager,ezc.price.schedule.line.manager,model_ezc_price_schedule_line,product.group_product_manager,1,1,1,1
+access_ezc_price_schedule_wizard_manager,ezc.price.schedule.wizard.manager,model_ezc_price_schedule_wizard,product.group_product_manager,1,1,1,1

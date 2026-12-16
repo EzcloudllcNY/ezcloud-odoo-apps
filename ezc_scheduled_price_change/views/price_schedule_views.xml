@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="price_schedule_view_list" model="ir.ui.view">
+        <field name="name">ezc.price.schedule.list</field>
+        <field name="model">ezc.price.schedule</field>
+        <field name="arch" type="xml">
+            <list string="Scheduled Price Changes"
+                  decoration-muted="state in ('done', 'cancel')"
+                  decoration-info="state == 'draft'">
+                <field name="name"/>
+                <field name="description"/>
+                <field name="date_start"/>
+                <field name="date_end" optional="show"/>
+                <field name="line_count" string="Products"/>
+                <field name="user_id" widget="many2one_avatar_user" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="state" widget="badge"
+                       decoration-info="state == 'draft'"
+                       decoration-warning="state == 'scheduled'"
+                       decoration-success="state == 'active'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="price_schedule_view_form" model="ir.ui.view">
+        <field name="name">ezc.price.schedule.form</field>
+        <field name="model">ezc.price.schedule</field>
+        <field name="arch" type="xml">
+            <form string="Scheduled Price Change">
+                <header>
+                    <button name="action_schedule" type="object" string="Schedule"
+                            class="btn-primary" invisible="state != 'draft'" data-hotkey="v"/>
+                    <button name="action_apply_now" type="object" string="Apply Now"
+                            invisible="state not in ('draft', 'scheduled')"
+                            confirm="Apply the new prices immediately?"/>
+                    <button name="action_revert_now" type="object" string="Revert Now"
+                            invisible="state != 'active'"
+                            confirm="Restore the previous prices now?"/>
+                    <button name="action_draft" type="object" string="Back to Draft"
+                            invisible="state not in ('scheduled', 'cancel')"/>
+                    <button name="action_cancel" type="object" string="Cancel"
+                            invisible="state not in ('draft', 'scheduled')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,scheduled,active,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button" name="action_view_products" type="object" icon="fa-cubes">
+                            <field name="line_count" string="Products" widget="statinfo"/>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                        <field name="description" placeholder="e.g. Black Friday"
+                               readonly="state in ('done', 'cancel')"/>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="date_start" readonly="state != 'draft'"/>
+                            <field name="date_end" readonly="state not in ('draft', 'active')"/>
+                        </group>
+                        <group>
+                            <field name="user_id" widget="many2one_avatar_user"/>
+                            <field name="company_id" groups="base.group_multi_company" readonly="state != 'draft'"/>
+                            <field name="date_applied" invisible="not date_applied"/>
+                            <field name="date_reverted" invisible="not date_reverted"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Products" name="products">
+                            <field name="line_ids" readonly="state != 'draft'">
+                                <list editable="bottom"
+                                      decoration-danger="new_margin_percent &lt; 0"
+                                      decoration-muted="state == 'skipped'">
+                                    <field name="company_id" column_invisible="True"/>
+                                    <field name="schedule_state" column_invisible="True"/>
+                                    <field name="product_tmpl_id"/>
+                                    <field name="cost" optional="show"/>
+                                    <field name="current_price" column_invisible="parent.state != 'draft'"/>
+                                    <field name="old_price" column_invisible="parent.state in ('draft', 'scheduled', 'cancel')"/>
+                                    <field name="new_price"/>
+                                    <field name="change_percent"
+                                           decoration-success="change_percent &gt; 0"
+                                           decoration-danger="change_percent &lt; 0"/>
+                                    <field name="new_margin_percent"
+                                           optional="show"/>
+                                    <field name="state" widget="badge" column_invisible="parent.state == 'draft'"
+                                           decoration-success="state == 'applied'"
+                                           decoration-info="state == 'reverted'"
+                                           decoration-warning="state == 'skipped'"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="note" placeholder="Why are prices changing? Who approved it?"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="price_schedule_view_calendar" model="ir.ui.view">
+        <field name="name">ezc.price.schedule.calendar</field>
+        <field name="model">ezc.price.schedule</field>
+        <field name="arch" type="xml">
+            <calendar string="Scheduled Price Changes" date_start="date_start" date_stop="date_end"
+                      color="user_id" mode="month" quick_create="0" event_open_popup="0">
+                <field name="description"/>
+                <field name="line_count" string="Products"/>
+                <field name="state"/>
+            </calendar>
+        </field>
+    </record>
+
+    <record id="price_schedule_view_search" model="ir.ui.view">
+        <field name="name">ezc.price.schedule.search</field>
+        <field name="model">ezc.price.schedule</field>
+        <field name="arch" type="xml">
+            <search string="Scheduled Price Changes">
+                <field name="name" string="Reference" filter_domain="['|', ('name', 'ilike', self), ('description', 'ilike', self)]"/>
+                <field name="line_ids" string="Product" filter_domain="[('line_ids.product_tmpl_id', 'ilike', self)]"/>
+                <field name="user_id"/>
+                <filter name="draft" string="Draft" domain="[('state', '=', 'draft')]"/>
+                <filter name="upcoming" string="Upcoming" domain="[('state', '=', 'scheduled')]"/>
+                <filter name="running" string="Active" domain="[('state', '=', 'active')]"/>
+                <filter name="done" string="Done" domain="[('state', '=', 'done')]"/>
+                <separator/>
+                <filter name="my" string="My Price Changes" domain="[('user_id', '=', uid)]"/>
+                <separator/>
+                <filter name="date_start" string="Apply On" date="date_start"/>
+                <group>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="group_user" string="Responsible" context="{'group_by': 'user_id'}"/>
+                    <filter name="group_date" string="Apply On" context="{'group_by': 'date_start'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_price_schedule" model="ir.actions.act_window">
+        <field name="name">Scheduled Price Changes</field>
+        <field name="res_model">ezc.price.schedule</field>
+        <field name="view_mode">list,form,calendar</field>
+        <field name="search_view_id" ref="price_schedule_view_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Plan your next price change
+            </p>
+            <p>
+                Select products in the product list and choose
+                <b>Actions &gt; Schedule Price Change</b>, or create one here.
+                New prices are applied automatically on the date you choose,
+                and can be restored when a promotion ends.
+            </p>
+        </field>
+    </record>
+
+</odoo>

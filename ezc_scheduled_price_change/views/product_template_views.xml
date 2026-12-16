@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_form_view_inherit_price_schedule" model="ir.ui.view">
+        <field name="name">product.template.form.inherit.ezc.price.schedule</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button class="oe_stat_button"
+                        name="action_view_price_schedules"
+                        type="object"
+                        icon="fa-calendar-check-o"
+                        groups="product.group_product_manager"
+                        invisible="not price_schedule_count">
+                    <field name="price_schedule_count" string="Price Changes" widget="statinfo"/>
+                </button>
+            </div>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="price_schedule_wizard_view_form" model="ir.ui.view">
+        <field name="name">ezc.price.schedule.wizard.form</field>
+        <field name="model">ezc.price.schedule.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Schedule Price Change">
+                <group string="Products">
+                    <field name="description" placeholder="e.g. Black Friday"/>
+                    <field name="product_tmpl_ids" widget="many2many_tags"/>
+                    <field name="categ_ids" widget="many2many_tags"/>
+                </group>
+                <group>
+                    <group string="New Prices">
+                        <field name="method"/>
+                        <label for="value"/>
+                        <div class="o_row">
+                            <field name="value" class="oe_inline"/>
+                            <span invisible="method not in ('percent_increase', 'percent_decrease')">%</span>
+                        </div>
+                        <field name="rounding"/>
+                    </group>
+                    <group string="When">
+                        <field name="date_start"/>
+                        <field name="date_end"/>
+                    </group>
+                </group>
+                <p class="text-muted">
+                    Nothing changes yet: the next screen shows every new price and margin
+                    so you can review and adjust them before scheduling.
+                </p>
+                <footer>
+                    <button name="action_preview" type="object" string="Preview" class="btn-primary" data-hotkey="q"/>
+                    <button string="Discard" class="btn-secondary" special="cancel" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_price_schedule_wizard" model="ir.actions.act_window">
+        <field name="name">Schedule Price Change</field>
+        <field name="res_model">ezc.price.schedule.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="group_ids" eval="[Command.link(ref('product.group_product_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">list,kanban</field>
+    </record>
+
+    <record id="action_price_schedule_wizard_variant" model="ir.actions.act_window">
+        <field name="name">Schedule Price Change</field>
+        <field name="res_model">ezc.price.schedule.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="group_ids" eval="[Command.link(ref('product.group_product_manager'))]"/>
+        <field name="binding_model_id" ref="product.model_product_product"/>
+        <field name="binding_view_types">list,kanban</field>
+    </record>
+
+</odoo>

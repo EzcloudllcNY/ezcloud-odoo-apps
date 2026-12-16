@@ -1,0 +1,794 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ezc_scheduled_price_change
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 11:22+0000\n"
+"PO-Revision-Date: 2026-12-16 11:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid ""
+"%s product(s) were skipped because their price was changed manually after "
+"the change was applied."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid ""
+"<span invisible=\"method not in ('percent_increase', "
+"'percent_decrease')\">%</span>"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.constraint,message:ezc_scheduled_price_change.constraint_ezc_price_schedule_line_product_uniq
+msgid "A product can only appear once in a price change."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule__state__active
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Active"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "Add at least one product to %s before scheduling it."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__categ_ids
+msgid ""
+"All products in these categories (and their subcategories) are added too."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid ""
+"An applied price change cannot be cancelled. Use 'Revert Now' to restore the"
+" previous prices."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_line__state__applied
+msgid "Applied"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__date_applied
+msgid "Applied At"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Apply Now"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__date_start
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__date_start
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Apply On"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Apply the new prices immediately?"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "Automatic processing failed: %s"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Back to Draft"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Cancel"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule__state__cancel
+msgid "Cancelled"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__method
+msgid "Change"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__change_percent
+msgid "Change %"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__schedule_state
+msgid "Change Status"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__rounding
+msgid ""
+"Charm pricing: round each new price to the nearest price with this ending."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__company_id
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__company_id
+msgid "Company"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__cost
+msgid "Cost"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__create_uid
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__create_uid
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__create_date
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__create_date
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__current_price
+msgid "Current Price"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__date_start
+msgid "Date and time when the new prices are applied."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__method__percent_decrease
+msgid "Decrease by %"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__method__amount_decrease
+msgid "Decrease by amount"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__description
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__description
+msgid "Description"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_line__change_percent
+msgid "Difference between the new price and the price it replaces."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid "Discard"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__display_name
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__display_name
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__display_name
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_product_template__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule__state__done
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Done"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule__state__draft
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Draft"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__state
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_line__schedule_state
+msgid ""
+"Draft: prices can still be reviewed and edited.\n"
+"Scheduled: new prices will be applied automatically on the start date.\n"
+"Active: new prices are applied and will be reverted on the end date.\n"
+"Done: the change is finished (applied, or applied and reverted)."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__rounding__90
+msgid "Ends in .90 (e.g. 24.90)"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__rounding__95
+msgid "Ends in .95 (e.g. 24.95)"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__rounding__99
+msgid "Ends in .99 (e.g. 24.99)"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/wizard/price_schedule_wizard.py:0
+msgid "Enter a value greater than zero."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__id
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__id
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__id
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_product_template__id
+msgid "ID"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__message_has_error
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__method__percent_increase
+msgid "Increase by %"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__method__amount_increase
+msgid "Increase by amount"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__write_uid
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__write_uid
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__write_date
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__write_date
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__new_margin_percent
+msgid "Margin %"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_line__new_margin_percent
+msgid "Margin on the new price, based on the product cost."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "My Price Changes"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "New"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__new_price
+msgid "New Price"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid "New Prices"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "New prices applied to %s product(s)."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__rounding__none
+msgid "No rounding"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_line__state__skipped
+msgid "Not Reverted"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__note
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Notes"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid ""
+"Nothing changes yet: the next screen shows every new price and margin\n"
+"                    so you can review and adjust them before scheduling."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "Only active price changes can be reverted."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "Only draft or scheduled price changes can be applied."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__date_end
+msgid ""
+"Optional. Date and time when the previous prices are restored (useful for "
+"promotions). Leave empty for a permanent change."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__date_end
+msgid "Optional. Restore the previous prices on this date (for promotions)."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_line__state__pending
+msgid "Pending"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.actions.act_window,help:ezc_scheduled_price_change.action_price_schedule
+msgid "Plan your next price change"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid "Preview"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "Previous prices restored on %s product(s)."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__old_price
+msgid "Price Before"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__schedule_id
+msgid "Price Change"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_product_product__price_schedule_count
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_product_template__price_schedule_count
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.product_template_form_view_inherit_price_schedule
+msgid "Price Changes"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__rounding
+msgid "Price Rounding"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_line__current_price
+msgid "Price at which the product is sold to customers."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model,name:ezc_scheduled_price_change.model_product_template
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__product_tmpl_id
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Product"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__categ_ids
+msgid "Product Categories"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_line__cost
+msgid ""
+"Product cost. For products with several variants, the average variant cost."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__line_ids
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__product_tmpl_ids
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_calendar
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_list
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid "Products"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__line_count
+msgid "Products Count"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__name
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Reference"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__user_id
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Responsible"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Restore the previous prices now?"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Revert Now"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__date_end
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__date_end
+msgid "Revert On"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_line__state__reverted
+msgid "Reverted"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__date_reverted
+msgid "Reverted At"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_line__old_price
+msgid "Sales price of the product at the moment the change was applied."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Schedule"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.actions.act_window,name:ezc_scheduled_price_change.action_price_schedule_wizard
+#: model:ir.actions.act_window,name:ezc_scheduled_price_change.action_price_schedule_wizard_variant
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid "Schedule Price Change"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model,name:ezc_scheduled_price_change.model_ezc_price_schedule_wizard
+msgid "Schedule a Bulk Price Change"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule__state__scheduled
+msgid "Scheduled"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model,name:ezc_scheduled_price_change.model_ezc_price_schedule
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Scheduled Price Change"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model,name:ezc_scheduled_price_change.model_ezc_price_schedule_line
+msgid "Scheduled Price Change Line"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.actions.act_window,name:ezc_scheduled_price_change.action_price_schedule
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_product_product__price_schedule_line_ids
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_product_template__price_schedule_line_ids
+#: model:ir.ui.menu,name:ezc_scheduled_price_change.menu_price_schedule
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_calendar
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_list
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Scheduled Price Changes"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.actions.server,name:ezc_scheduled_price_change.ir_cron_process_price_schedules_ir_actions_server
+msgid "Scheduled Price Changes: apply and revert prices"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/wizard/price_schedule_wizard.py:0
+msgid "Select at least one product or category."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.actions.act_window,help:ezc_scheduled_price_change.action_price_schedule
+msgid ""
+"Select products in the product list and choose\n"
+"                <b>Actions &gt; Schedule Price Change</b>, or create one here.\n"
+"                New prices are applied automatically on the date you choose,\n"
+"                and can be restored when a promotion ends."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__method__fixed
+msgid "Set a fixed price"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__description
+msgid ""
+"Short label for this change, e.g. 'Black Friday' or '2027 price increase'."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid ""
+"Some products are already in another scheduled price change for an overlapping period:\n"
+"%s"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__state
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_line__state
+msgid "State"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Status"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/wizard/price_schedule_wizard.py:0
+#: model:ir.model.constraint,message:ezc_scheduled_price_change.constraint_ezc_price_schedule_check_dates
+msgid "The revert date must be later than the apply date."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_search
+msgid "Upcoming"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__value
+msgid "Value"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,field_description:ezc_scheduled_price_change.field_ezc_price_schedule__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid "When"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields.selection,name:ezc_scheduled_price_change.selection__ezc_price_schedule_wizard__rounding__whole
+msgid "Whole number (e.g. 25.00)"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+msgid "Why are prices changing? Who approved it?"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "You cannot delete a price change that has already been applied."
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model:ir.model.fields,help:ezc_scheduled_price_change.field_ezc_price_schedule_wizard__description
+msgid "e.g. 'Black Friday' or 'Spring price update'"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:ezc_scheduled_price_change.price_schedule_wizard_view_form
+msgid "e.g. Black Friday"
+msgstr ""
+
+#. module: ezc_scheduled_price_change
+#. odoo-python
+#: code:addons/ezc_scheduled_price_change/models/price_schedule.py:0
+msgid "id"
+msgstr ""

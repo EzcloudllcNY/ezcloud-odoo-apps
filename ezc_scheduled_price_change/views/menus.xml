@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_price_schedule"
+              name="Scheduled Price Changes"
+              parent="sale.product_menu_catalog"
+              action="action_price_schedule"
+              groups="product.group_product_manager"
+              sequence="40"/>
+</odoo>
